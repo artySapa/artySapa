@@ -1,0 +1,24 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "- 👋 Hi, my name is Arty - 👨‍💻 I’m happy to collaborate on any project with anyone - 📫 How to reach me: sapartyom@g.ucla.edu",
+  "main": "index.js",
+  "scripts": {
+    "lint": "markdownlint-cli2 '**/*.md' '#node_modules'",
+    "test": "markdownlint-cli2 '**/*.md' '#node_modules'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artySapa/artySapa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/artySapa/artySapa/issues"
+  },
+  "homepage": "https://github.com/artySapa/artySapa#readme",
+  "devDependencies": {
+    "markdownlint-cli2": "^0.21.0"
+  }
+}
